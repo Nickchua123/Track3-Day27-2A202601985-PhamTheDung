@@ -1,0 +1,17 @@
+[
+  {
+    "timestamp": "2026-08-29T11:41:17.380863",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit_20M",
+    "confidence": 0.95,
+    "reviewer_id": "manager_charlie",
+    "decision": "edit",
+    "details": {
+      "customer_id": "CUST_EDIT_04",
+      "original_action": "increase_credit_limit_50M",
+      "edited_action": "increase_credit_limit_20M",
+      "reasoning": "VIP customer asking for 50M limit.",
+      "result": "[EDITED & APPROVED] Người duyệt manager_charlie đã chỉnh sửa thành: 'increase_credit_limit_20M'. Hành động chỉnh sửa đã được thực thi cho khách hàng CUST_EDIT_04."
+    }
+  }
+]
